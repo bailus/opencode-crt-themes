@@ -1,21 +1,35 @@
 # OpenCode CRT themes
 
-Retro CRT themes for the [OpenCode](https://opencode.ai) terminal UI. They are
-based on OpenCode's built-in `matrix` theme, with its green replaced by the
-hues from [CRT Themes](https://github.com/krueger71/crt-themes) for VS Code.
+Retro CRT themes for the [OpenCode](https://opencode.ai) terminal UI.
 
-| Theme | Main colour | Modes |
-| --- | --- | --- |
-| `crt-green` | `#33ff00` | dark and light |
-| `crt-amber` | `#ffb000` | dark and light |
-| `crt-gray` | `#bbbbbb` | dark and light |
-| `crt-blue` | `#0099ff` | dark and light |
-| `crt-red` | `#ff2222` | dark and light |
-| `crt-64` | `#6c5eb5` on `#352879` | always dark |
-| `crt-paper` | `#0f0f0f` on `#f0f0f0` | always light |
+| Theme | Main colour |
+| --- | --- |
+| `crt-green` | `#33ff00` |
+| `crt-amber` | `#ffb000` |
+| `crt-gray` | `#bbbbbb` |
+| `crt-blue` | `#0099ff` |
+| `crt-red` | `#ff2222` |
 
-Some shades are adjusted for contrast, mostly in light mode. In `crt-64` the
-original purple is too dim for text, so it is lightened to `#b2a8ff`.
+All of them are always dark, even when OpenCode is in light mode: old CRTs
+didn't have one.
+
+Backgrounds and main text use exactly the same colours as
+[CRT Themes](https://github.com/krueger71/crt-themes) for VS Code: the
+main colour on `#111111`.
+
+## Screenshots
+
+| `crt-green` | `crt-amber` |
+| --- | --- |
+| ![OpenCode with the crt-green theme](screenshots/crt-green.png) | ![OpenCode with the crt-amber theme](screenshots/crt-amber.png) |
+
+| `crt-gray` | `crt-blue` |
+| --- | --- |
+| ![OpenCode with the crt-gray theme](screenshots/crt-gray.png) | ![OpenCode with the crt-blue theme](screenshots/crt-blue.png) |
+
+| `crt-red` |
+| --- |
+| ![OpenCode with the crt-red theme](screenshots/crt-red.png) |
 
 ## Install
 
@@ -37,8 +51,7 @@ the theme in `~/.config/opencode/cli.json`:
 ```json
 {
   "theme": {
-    "name": "crt-amber",
-    "mode": "dark"
+    "name": "crt-amber"
   }
 }
 ```
@@ -50,7 +63,7 @@ If the themes aren't listed, restart OpenCode.
 - Unlike the originals, these are not single-colour: `matrix`'s accents are
   kept so that syntax highlighting stays useful.
 - Accents too close to a theme's main colour are replaced: with green in
-  `crt-amber`, `crt-blue` and `crt-64`, and with magenta in `crt-red`.
+  `crt-amber` and `crt-blue`, and with magenta in `crt-red`.
 - Added and removed lines in diffs are green and red in every theme.
 
 To adjust a theme, edit the named colours in `defs` at the top of its file.
@@ -59,12 +72,10 @@ Tested with OpenCode 2.6.7.
 
 ## Licence
 
-Copyright (C) 2026 Sam
+[MIT](LICENSE).
 
-This program is free software: you can redistribute it and/or modify it under
-the terms of the GNU General Public License as published by the Free Software
-Foundation, either version 3 of the License, or (at your option) any later
-version. It comes with no warranty. See [LICENSE](LICENSE).
-
-`matrix` and CRT Themes are both under the MIT License. Their notices are in
+These themes are based on [OpenCode](https://github.com/anomalyco/opencode)'s
+built-in `matrix` theme, with its green replaced by the hues from
+[CRT Themes](https://github.com/krueger71/crt-themes) for VS Code. 
+`matrix` and CRT Themes are also under the MIT License. Their notices are in
 [THIRD-PARTY-NOTICES](THIRD-PARTY-NOTICES).

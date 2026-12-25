@@ -1,13 +1,12 @@
 {
   "$schema": "https://opencode.ai/theme.json",
   "defs": {
-    "ink0": "#110b0a",
-    "ink1": "#170f0e",
-    "ink2": "#231514",
-    "ink3": "#34201d",
+    "ink0": "#111111",
+    "ink1": "#181212",
+    "ink2": "#211212",
+    "ink3": "#311313",
     "phosphor": "#ff2222",
     "phosphorDim": "#e5493d",
-    "phosphorHi": "#fe7c6e",
     "cyan": "#00efff",
     "teal": "#24f6d9",
     "purple": "#c770ff",
@@ -15,220 +14,208 @@
     "magenta": "#ff4bd8",
     "yellow": "#e6ff57",
     "blue": "#30b3ff",
-    "gray": "#b29490",
-    "lightBg": "#faeeec",
-    "lightGray": "#725d5b",
-    "lightInk1": "#e9dbd9",
-    "lightPaper": "#f3e5e3",
-    "lightText": "#3a2522",
-    "phosphorDimLight": "#b00008",
-    "tealLight": "#006f61",
-    "purpleLight": "#8e34c1",
-    "orangeLight": "#8c5500",
-    "magentaLight": "#b50096",
-    "yellowLight": "#5b6800",
-    "blueLight": "#00689b"
+    "gray": "#b29490"
   },
   "theme": {
     "primary": {
       "dark": "phosphor",
-      "light": "phosphorDimLight"
+      "light": "phosphor"
     },
     "secondary": {
       "dark": "cyan",
-      "light": "tealLight"
+      "light": "cyan"
     },
     "accent": {
       "dark": "purple",
-      "light": "purpleLight"
+      "light": "purple"
     },
     "error": {
       "dark": "magenta",
-      "light": "magentaLight"
+      "light": "magenta"
     },
     "warning": {
       "dark": "yellow",
-      "light": "yellowLight"
+      "light": "yellow"
     },
     "success": {
       "dark": "#62ff94",
-      "light": "#007226"
+      "light": "#62ff94"
     },
     "info": {
       "dark": "blue",
-      "light": "blueLight"
+      "light": "blue"
     },
     "text": {
-      "dark": "phosphorHi",
-      "light": "lightText"
+      "dark": "phosphor",
+      "light": "phosphor"
     },
     "textMuted": {
       "dark": "gray",
-      "light": "lightGray"
+      "light": "gray"
     },
     "background": {
       "dark": "ink0",
-      "light": "lightBg"
+      "light": "ink0"
     },
     "backgroundPanel": {
       "dark": "ink1",
-      "light": "lightPaper"
+      "light": "ink1"
     },
     "backgroundElement": {
       "dark": "ink2",
-      "light": "lightInk1"
+      "light": "ink2"
     },
     "border": {
       "dark": "ink3",
-      "light": "lightGray"
+      "light": "ink3"
     },
     "borderActive": {
       "dark": "phosphor",
-      "light": "phosphorDimLight"
+      "light": "phosphor"
     },
     "borderSubtle": {
       "dark": "ink2",
-      "light": "lightInk1"
+      "light": "ink2"
     },
     "diffAdded": {
       "dark": "#1cc24b",
-      "light": "#017b2a"
+      "light": "#1cc24b"
     },
     "diffRemoved": {
       "dark": "#ff4b4b",
-      "light": "#d10e24"
+      "light": "#ff4b4b"
     },
     "diffContext": {
       "dark": "gray",
-      "light": "lightGray"
+      "light": "gray"
     },
     "diffHunkHeader": {
       "dark": "blue",
-      "light": "blueLight"
+      "light": "blue"
     },
     "diffHighlightAdded": {
       "dark": "#77ffaf",
-      "light": "#26784e"
+      "light": "#77ffaf"
     },
     "diffHighlightRemoved": {
       "dark": "#ff7171",
-      "light": "#c82c2f"
+      "light": "#ff7171"
     },
     "diffAddedBg": {
       "dark": "#132616",
-      "light": "#e0efde"
+      "light": "#132616"
     },
     "diffRemovedBg": {
       "dark": "#261212",
-      "light": "#f9e5e5"
+      "light": "#261212"
     },
     "diffContextBg": {
       "dark": "ink1",
-      "light": "lightPaper"
+      "light": "ink1"
     },
     "diffLineNumber": {
       "dark": "gray",
-      "light": "lightGray"
+      "light": "gray"
     },
     "diffAddedLineNumberBg": {
       "dark": "#0f1b11",
-      "light": "#d6e7d2"
+      "light": "#0f1b11"
     },
     "diffRemovedLineNumberBg": {
       "dark": "#1b1414",
-      "light": "#f2d2d2"
+      "light": "#1b1414"
     },
     "markdownText": {
-      "dark": "phosphorHi",
-      "light": "lightText"
+      "dark": "phosphor",
+      "light": "phosphor"
     },
     "markdownHeading": {
       "dark": "cyan",
-      "light": "tealLight"
+      "light": "cyan"
     },
     "markdownLink": {
       "dark": "blue",
-      "light": "blueLight"
+      "light": "blue"
     },
     "markdownLinkText": {
       "dark": "teal",
-      "light": "tealLight"
+      "light": "teal"
     },
     "markdownCode": {
       "dark": "phosphorDim",
-      "light": "phosphorDimLight"
+      "light": "phosphorDim"
     },
     "markdownBlockQuote": {
       "dark": "gray",
-      "light": "lightGray"
+      "light": "gray"
     },
     "markdownEmph": {
       "dark": "orange",
-      "light": "orangeLight"
+      "light": "orange"
     },
     "markdownStrong": {
       "dark": "yellow",
-      "light": "yellowLight"
+      "light": "yellow"
     },
     "markdownHorizontalRule": {
       "dark": "gray",
-      "light": "lightGray"
+      "light": "gray"
     },
     "markdownListItem": {
       "dark": "blue",
-      "light": "blueLight"
+      "light": "blue"
     },
     "markdownListEnumeration": {
       "dark": "teal",
-      "light": "tealLight"
+      "light": "teal"
     },
     "markdownImage": {
       "dark": "blue",
-      "light": "blueLight"
+      "light": "blue"
     },
     "markdownImageText": {
       "dark": "teal",
-      "light": "tealLight"
+      "light": "teal"
     },
     "markdownCodeBlock": {
-      "dark": "phosphorHi",
-      "light": "lightText"
+      "dark": "phosphor",
+      "light": "phosphor"
     },
     "syntaxComment": {
       "dark": "gray",
-      "light": "lightGray"
+      "light": "gray"
     },
     "syntaxKeyword": {
       "dark": "purple",
-      "light": "purpleLight"
+      "light": "purple"
     },
     "syntaxFunction": {
       "dark": "blue",
-      "light": "blueLight"
+      "light": "blue"
     },
     "syntaxVariable": {
-      "dark": "phosphorHi",
-      "light": "lightText"
+      "dark": "phosphor",
+      "light": "phosphor"
     },
     "syntaxString": {
       "dark": "phosphorDim",
-      "light": "phosphorDimLight"
+      "light": "phosphorDim"
     },
     "syntaxNumber": {
       "dark": "orange",
-      "light": "orangeLight"
+      "light": "orange"
     },
     "syntaxType": {
       "dark": "yellow",
-      "light": "yellowLight"
+      "light": "yellow"
     },
     "syntaxOperator": {
       "dark": "teal",
-      "light": "tealLight"
+      "light": "teal"
     },
     "syntaxPunctuation": {
-      "dark": "phosphorHi",
-      "light": "lightText"
+      "dark": "phosphor",
+      "light": "phosphor"
     }
   }
 }
