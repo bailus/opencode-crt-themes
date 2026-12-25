@@ -17,6 +17,28 @@ work:
 When you add a theme, add its screenshot to the README. When you remove or
 rename one, do the same to its screenshot and README entry.
 
+## Colours
+
+- Write hex values only under `hue`. Everything in `base` refers to them by name
+  (`$hue.<scale>.<step>`) or is `transparent`.
+- `base` is identical in every theme. If you change it, change it in all of them.
+- Every theme has the same scales: `phosphor`, `screen`, `panel` and `extra`. The
+  README lists what each is for. Don't name a scale after a colour.
+- OpenCode requires all nine steps in a scale, and uses some of them directly, so
+  don't reorder the steps.
+
+Check the first two rules with this script, which prints nothing if they hold:
+
+```sh
+python3 - themes/*.json <<'EOF'
+import json, sys
+bases = {f: json.dumps(json.load(open(f))["base"]) for f in sys.argv[1:]}
+for f, base in bases.items():
+    if "#" in base: print(f, "has a hex value in base")
+if len(set(bases.values())) > 1: print("base differs between themes")
+EOF
+```
+
 ## Taking screenshots
 
 ```sh

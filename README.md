@@ -47,17 +47,39 @@ If the themes aren't listed, restart OpenCode.
 
 - Each theme uses a single hue. Every other colour is the main colour with a
   different lightness or saturation.
-- Emphasis comes from lightness: headings and bold text are the palest, then
-  function and variable names. Strings and URLs use the main colour, while
-  keywords and secondary text are dimmer. In `crt-light` this is reversed:
-  emphasised text is the darkest.
+- Emphasis comes from lightness: headings, bold text, and function and variable
+  names are paler than the main colour, which strings and URLs use. Keywords and
+  secondary text are dimmer. In `crt-light` this is reversed: emphasised text is
+  the darkest.
 - Added lines in diffs have a stronger background than removed ones, and errors
-  use the most emphasised shade instead of red.
+  use the same shade as headings instead of red.
 
-To adjust a theme, edit the colours in its file. Most are either a hex value or a
-reference to a colour in the `hue` lists at the end. The `panel` list is what
-gives the input box the same background as the page: OpenCode draws the box in
-the colour one step before the panels' own (`600` rather than `700`).
+To adjust a theme, edit the hex values under `hue` at the end of its file. The
+rest of the file refers to them by name, such as `$hue.extra.400`, and is the
+same in every theme. The names are also the same in every theme:
+
+| Scale | Colours |
+| --- | --- |
+| `phosphor` | The main colour (`400`) and shades of it, for accents and interactive items |
+| `screen` | Text (`100` to `300`) down to the page background (`900`) |
+| `panel` | A copy of `screen` for panels, with the page background as `600` |
+| `extra` | Colours for particular purposes, listed below |
+
+| `extra` step | Used for |
+| --- | --- |
+| `100` | Function and variable names, emphasis, link text, warnings, successes, added lines |
+| `200` | Headings, bold text, errors, highlights in added lines |
+| `300` | Numbers, types, operators, inline code, list markers, information, highlights in removed lines |
+| `400` | Keywords |
+| `500` | Nothing: a copy of `400`, as OpenCode requires all nine steps |
+| `600` | Borders |
+| `700` | Background of added lines |
+| `800` | Background of removed lines |
+| `900` | Background of unchanged lines in diffs |
+
+The `panel` scale gives the input box the same background as the page: OpenCode
+draws the box in the colour one step before the panels' own (`600` rather than
+`700`).
 
 Tested with OpenCode 2.6.7.
 
