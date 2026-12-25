@@ -54,10 +54,10 @@ If the themes aren't listed, restart OpenCode.
 - Added lines in diffs have a stronger background than removed ones, and errors
   use the most emphasised shade instead of red.
 
-To adjust a theme, edit the named colours in `defs` at the top of its file.
-`crt-gray` and `crt-light` have no `defs`: they use OpenCode's newer theme
-format, because the older one makes some text hard to read in a theme with no
-hue. Edit their colours in place.
+To adjust a theme, edit the colours in its file. Most are either a hex value or a
+reference to a colour in the `hue` lists at the end. The `panel` list is what
+gives the input box the same background as the page: OpenCode draws the box in
+the colour one step before the panels' own (`600` rather than `700`).
 
 Tested with OpenCode 2.6.7.
 

@@ -51,7 +51,7 @@
     "background": {
       "base": "$hue.neutral.900",
       "raised": {
-        "base": "$hue.neutral.700",
+        "base": "$hue.panel.700",
         "high": "$hue.neutral.600",
         "max": "$hue.neutral.500"
       },
@@ -181,6 +181,17 @@
         "700": "#242424",
         "800": "#1a1a1a",
         "900": "#121212"
+      },
+      "panel": {
+        "100": "#bbbbbb",
+        "200": "#878787",
+        "300": "#656565",
+        "400": "#505050",
+        "500": "#333333",
+        "600": "#111111",
+        "700": "#1a1a1a",
+        "800": "#161616",
+        "900": "#111111"
       },
       "accent": "$hue.phosphor",
       "interactive": "$hue.phosphor",
